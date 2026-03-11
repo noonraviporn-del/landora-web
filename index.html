@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LANDORA - Real Estate Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Kanit', sans-serif; }</style>
+</head>
+<body class="bg-gray-50">
+    <nav class="bg-white shadow-md p-4 flex justify-between items-center sticky top-0 z-50">
+        <div class="text-2xl font-bold text-blue-900">LANDORA</div>
+        <div class="flex items-center space-x-4">
+            <button onclick="switchLang()" id="lang-btn" class="border px-3 py-1 rounded-md font-bold border-gray-300">EN</button>
+            <button id="login-btn" onclick="login()" class="bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800">เข้าสู่ระบบ / Login</button>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-20 px-4 text-center">
+        <h1 id="hero-title" class="text-3xl md:text-5xl font-bold mb-6">ค้นหาอสังหาฯ ทั่วไทย ด้วยระบบคุ้มครองนักแชร์ 2%</h1>
+        <div class="max-w-3xl mx-auto flex bg-white p-2 rounded-2xl shadow-xl">
+            <input type="text" id="search-input" placeholder="ค้นหาด้วย PID หรือ จังหวัด..." class="flex-grow p-3 text-gray-800 outline-none rounded-l-xl">
+            <button class="bg-orange-500 text-white px-8 py-3 rounded-xl font-bold hover:bg-orange-600">Search</button>
+        </div>
+    </header>
+
+    <main class="max-w-lg mx-auto mt-10 p-8 bg-white rounded-3xl shadow-lg border border-gray-100">
+        <div class="text-center mb-6">
+            <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden border-2 border-blue-100">
+                <img id="user-pic" src="https://via.placeholder.com/80" alt="profile">
+            </div>
+            <h2 id="user-name" class="text-xl font-bold text-gray-700">ชื่อของคุณ</h2>
+        </div>
+        <div class="space-y-4">
+            <label class="block text-sm font-semibold text-gray-600">พื้นที่ทำงาน</label>
+            <input type="text" id="work-area" placeholder="เช่น กรุงเทพฯ, เชียงใหม่" class="w-full p-3 border rounded-xl outline-none focus:ring-2 focus:ring-blue-500">
+            <div class="flex items-center space-x-2">
+                <input type="checkbox" id="contract-check" class="w-4 h-4">
+                <span class="text-sm text-gray-600">ยอมรับเงื่อนไขค่าคอมมิชชั่น 2%</span>
+            </div>
+            <button onclick="savePartner()" class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700">สมัครเลย</button>
+        </div>
+    </main>
+
+    <script type="module">
+        const firebaseConfig = {
+            apiKey: "AIzaSyAY5zdqSuyMYT4SiRL31UclZXNpKEczt8A",
+            authDomain: "landora-web.firebaseapp.com",
+            projectId: "landora-web",
+            storageBucket: "landora-web.firebasestorage.app"
+            messagingSenderId: "179087055406",
+            appId: "1:179087055406:web:eca75f2e5e941418189dbf",
+        };
+        // ระบบจะทำงานต่อจากนี้...
+    </script>
+</body>
+</html>
